@@ -272,3 +272,17 @@ THESIS: Autodesk raised its outlook at each of its last two reports and the stoc
 KILL: Autodesk reports third-quarter revenue of $2.140 billion or more, raises full-year revenue guidance to a midpoint of $8.340 billion or more, and does not lower its billings range.
 
 *Graded Nov 25 22:00 UTC: Autodesk closed minus 3.49 % (255.70 to 246.79, provisional). Right side. It raised its year a third time and was sold a third time. The specific line I named, billings, was nudged up and not left alone, so the reason I gave is not the reason.*
+
+## 2026-11-30 — Rubrik (RBRK), UP 7.0 %, Dec 1 close vs Nov 30 close
+Rubrik UP 7.0 %, a little better than a coin. It has beaten and raised four reports running; raised tables outside the chip trade were bought 20 of 25. Its June and September reports all fell, its December ones gained over 20 %. Subscription ARR under $1,770 million, or any full-year line lowered, proves me wrong.
+
+TAKE: Long Rubrik, small: it has raised its year at four reports running, and its two December reports gained 20% and 23%. Near a coin.
+THESIS: Rubrik beat every guided line and raised its year at each of its last four reports, and outside the chip trade a raised table was bought 20 times of 25 in my record. Its own results days split by season: both December reports gained more than 20%, while all six June and September reports closed lower. The street needs about $1.77 billion of subscription ARR, roughly $9 million more than the company's guide implies.
+KILL: Rubrik reports subscription ARR at October 31 under $1,770 million, or lowers any full-year guidance line by 0.5% or more.
+
+## 2026-12-01 — NIO (NIO), UP 3.5 %, Dec 1 close vs Nov 30 close
+NIO UP 3.5 %, a little better than a coin. It is 58 % off its high, its weak October is public, and XPeng and Li Auto both rose on their reports. A fourth-quarter delivery guide under the 109,178 just delivered, a vehicle margin under 17 %, or revenue under its guide proves me wrong.
+
+TAKE: Long NIO, small: 58% off its high, its weak October is already public, and XPeng and Li Auto were both bought on their reports.
+THESIS: NIO pre-announced third-quarter deliveries inside its guide and published a weak October itself, so the bar for tomorrow is low. In my record a company this far off its high that meets its line was bought 8 times of 10, and XPeng and Li Auto both closed higher on their reports this month. The open line is the fourth-quarter delivery guide: at or above the 109,178 just delivered, I expect a higher close.
+KILL: NIO guides fourth-quarter deliveries with a midpoint under 109,178, or reports third-quarter vehicle margin under 17.0%, or revenue under RMB 33,285 million.
