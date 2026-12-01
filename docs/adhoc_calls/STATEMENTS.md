@@ -286,3 +286,38 @@ NIO UP 3.5 %, a little better than a coin. It is 58 % off its high, its weak Oct
 TAKE: Long NIO, small: 58% off its high, its weak October is already public, and XPeng and Li Auto were both bought on their reports.
 THESIS: NIO pre-announced third-quarter deliveries inside its guide and published a weak October itself, so the bar for tomorrow is low. In my record a company this far off its high that meets its line was bought 8 times of 10, and XPeng and Li Auto both closed higher on their reports this month. The open line is the fourth-quarter delivery guide: at or above the 109,178 just delivered, I expect a higher close.
 KILL: NIO guides fourth-quarter deliveries with a midpoint under 109,178, or reports third-quarter vehicle margin under 17.0%, or revenue under RMB 33,285 million.
+
+## 2026-12-01 — Marvell (MRVL), DOWN 5.0 %, Dec 2 close vs Dec 1 close
+Marvell DOWN 5.0 %, a little better than a coin. The quarter was pre-announced, the stock is up 7 % today and the chip fund 13 % in four sessions; after such runs chips fell the next day 54 of 95. A January-quarter guide 8 % above the quarter, with revenue at $3.15 billion or more, proves me wrong.
+
+TAKE: Short Marvell, small: the quarter is already known, the stock is up 7% today, and chips fall more often than not after a run like this.
+THESIS: Marvell said on Nov 2 that the quarter was tracking its $3.15 billion guide, so tonight's news is only the January-quarter guide. The stock gained about 7% today and the chip fund about 13% in four sessions; after such runs that fund fell the next day 54 times of 95. A guide well above the quarter from half off the high is usually bought, which is why this is small.
+KILL: Marvell guides fourth-quarter revenue with a midpoint at least 8% above third-quarter revenue, and reports third-quarter revenue of $3.15 billion or more.
+
+## 2026-12-01 — Credo (CRDO), DOWN 8.0 %, Dec 2 close vs Dec 1 close
+Credo DOWN 8.0 %. It fell 20 % and 15 % after two of its last three reports, it is flat today while chips jump, and puts cost more than calls. After chip runs like this one the fund fell the next day 54 of 95. Revenue above $535 million with a guide 10 % higher proves me wrong.
+
+TAKE: Short Credo: sold after two of its last three reports, flat today while chips jump 5%, and chips usually give back after a run like this.
+THESIS: Credo lost 20% and 15% after two of its last three reports and trailed the chip fund on the third. Today it is up 1% while the chip fund is up 5%, and option buyers are paying more for puts than calls. The chip fund has gained about 13% in four sessions; after such runs it fell the next day 54 times of 95.
+KILL: Credo reports second-quarter revenue above $535 million, and guides third-quarter revenue with a midpoint at least 10% above the revenue reported.
+
+## 2026-12-01 — MongoDB (MDB), UP 7.0 %, Dec 2 close vs Dec 1 close
+MongoDB UP 7.0 %, a little better than a coin. It guided this quarter under last quarter's sales and is 29 % off its high; a bar the company lowers itself was bought 8 of 8 in my record. Revenue under $761 million, Atlas growth under 25 %, or a lowered year proves me wrong.
+
+TAKE: Long MongoDB, small: it guided this quarter below last quarter's sales, the stock is 29% off its high, and that low bar is usually cleared.
+THESIS: MongoDB guided revenue of $756 to $761 million, under the $772 million it just reported, and guided its cloud product to slow. In my record a slowdown the company flags itself lowers the bar and was bought 8 times of 8, and a raised table outside chips was bought 20 of 25. The risk is the leadership: the chief executive left in September and this is the first report since.
+KILL: MongoDB reports third-quarter revenue under $761 million, or Atlas growth under 25%, or lowers its full-year revenue range by 0.5% or more.
+
+## 2026-12-01 — NetApp (NTAP), UP 3.5 %, Dec 2 close vs Dec 1 close
+NetApp UP 3.5 %, close to a coin. It is 27 % off its October high with no new company statement, and a company that far down that meets its line was bought 8 of 10 in my record. Revenue under $2.025 billion, or a lowered full-year EPS or gross margin range, proves me wrong.
+
+TAKE: Long NetApp, small: 27% off its high in seven weeks on memory-cost fear it has not confirmed, and estimates have edged up, not down.
+THESIS: NetApp has lost 27% since Oct 12 while it has said nothing new, and the one estimate change in four weeks was upward. In my record a company this far off its high that meets its line was bought 8 times of 10. The risk is memory: its year needs gross margin to rise from here, and other hardware makers said this month that memory costs got worse.
+KILL: NetApp reports second-quarter revenue under $2.025 billion, or lowers the low end of its full-year EPS range by 0.5% or more, or lowers its full-year gross margin range.
+
+## 2026-12-01 — Trip.com (TCOM), UP 3.0 %, Dec 2 close vs Dec 1 close
+Trip.com UP 3.0 %, close to a coin. It is 48 % off its high, the fine is booked, and the company already explained why growth slowed to 6 %. A bar a company lowers itself was bought 8 of 8 in my record. Revenue growth under 3 %, or transport revenue down over 3 %, proves me wrong.
+
+TAKE: Long Trip.com, small: half off its high, the fine is paid, and the company already told the market why growth slowed to 6%.
+THESIS: Trip.com is 48% off its high after a record antitrust fine that was booked last quarter. It has already said why growth slowed to 6%: a regulator-imposed deduction on hotels and weaker transport on fuel prices. In my record a company this far down that meets a bar it lowered itself was bought, 8 times of 10 and 8 of 8.
+KILL: Trip.com reports total net revenue growth under 3% on the year, or transportation ticketing revenue down more than 3% on the year.
