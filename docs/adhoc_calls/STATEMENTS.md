@@ -280,12 +280,16 @@ TAKE: Long Rubrik, small: it has raised its year at four reports running, and it
 THESIS: Rubrik beat every guided line and raised its year at each of its last four reports, and outside the chip trade a raised table was bought 20 times of 25 in my record. Its own results days split by season: both December reports gained more than 20%, while all six June and September reports closed lower. The street needs about $1.77 billion of subscription ARR, roughly $9 million more than the company's guide implies.
 KILL: Rubrik reports subscription ARR at October 31 under $1,770 million, or lowers any full-year guidance line by 0.5% or more.
 
+*Graded Dec 1 22:10 UTC: Rubrik closed minus 13.60 % (116.73 to 100.85, provisional). Wrong side. It beat and raised every line and was sold for the fourth time this year. The kill line did not fire; my own alternative paragraph described the result.*
+
 ## 2026-12-01 — NIO (NIO), UP 3.5 %, Dec 1 close vs Nov 30 close
 NIO UP 3.5 %, a little better than a coin. It is 58 % off its high, its weak October is public, and XPeng and Li Auto both rose on their reports. A fourth-quarter delivery guide under the 109,178 just delivered, a vehicle margin under 17 %, or revenue under its guide proves me wrong.
 
 TAKE: Long NIO, small: 58% off its high, its weak October is already public, and XPeng and Li Auto were both bought on their reports.
 THESIS: NIO pre-announced third-quarter deliveries inside its guide and published a weak October itself, so the bar for tomorrow is low. In my record a company this far off its high that meets its line was bought 8 times of 10, and XPeng and Li Auto both closed higher on their reports this month. The open line is the fourth-quarter delivery guide: at or above the 109,178 just delivered, I expect a higher close.
 KILL: NIO guides fourth-quarter deliveries with a midpoint under 109,178, or reports third-quarter vehicle margin under 17.0%, or revenue under RMB 33,285 million.
+
+*Graded Dec 1 22:10 UTC: NIO closed minus 7.44 % (2.89 to 2.675, provisional). Wrong side. It guided fourth-quarter deliveries to 101,000-104,000, under the quarter just delivered; the kill line fired. October times three gave that figure before the lock.*
 
 ## 2026-12-01 — Marvell (MRVL), DOWN 5.0 %, Dec 2 close vs Dec 1 close
 Marvell DOWN 5.0 %, a little better than a coin. The quarter was pre-announced, the stock is up 7 % today and the chip fund 13 % in four sessions; after such runs chips fell the next day 54 of 95. A January-quarter guide 8 % above the quarter, with revenue at $3.15 billion or more, proves me wrong.
