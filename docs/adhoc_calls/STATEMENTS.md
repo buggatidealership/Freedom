@@ -325,3 +325,31 @@ Trip.com UP 3.0 %, close to a coin. It is 48 % off its high, the fine is booked,
 TAKE: Long Trip.com, small: half off its high, the fine is paid, and the company already told the market why growth slowed to 6%.
 THESIS: Trip.com is 48% off its high after a record antitrust fine that was booked last quarter. It has already said why growth slowed to 6%: a regulator-imposed deduction on hotels and weaker transport on fuel prices. In my record a company this far down that meets a bar it lowered itself was bought, 8 times of 10 and 8 of 8.
 KILL: Trip.com reports total net revenue growth under 3% on the year, or transportation ticketing revenue down more than 3% on the year.
+
+## 2026-12-02 — Salesforce (CRM), DOWN 9.4 %, Dec 3 close vs Dec 2 close
+Salesforce DOWN 9.4 %, near a coin. Reports that beat and raised were sold this week: Rubrik lost 13.6 %, MongoDB and NetApp fell today. Three acquisitions can trim the margin guide. Revenue of $11.50 billion, cRPO growth of 14 % and a held 34.3 % margin guide, with a higher close, proves me wrong.
+
+TAKE: Short Salesforce, near a coin: good reports were sold hard this week, and three acquisitions can trim its margin guide.
+THESIS: Three companies that beat and raised this week were sold: Rubrik lost 13.6%, and MongoDB and NetApp were 17% and 8% lower in today's session. Salesforce is 28% off its high and my record says such a base buys a met report 8 times of 10, so I am calling against my own fitting cell on three days of evidence. Its guide must also absorb three acquisitions, and a table that raises sales and lowers margin was sold 2 times of 2.
+KILL: Salesforce reports third-quarter revenue of $11.50 billion or more and cRPO growth of 14% or more, and holds its full-year non-GAAP operating margin guide at 34.3% or higher.
+
+## 2026-12-02 — Snowflake (SNOW), DOWN 12.7 %, Dec 3 close vs Dec 2 close
+Snowflake DOWN 12.7 %. It rose after 7 of its last 8 reports, but the three that followed a five-session gain of 5 % or more all fell, by 11 to 18 %. It is up 8 % in five sessions. Product revenue of $1,625 million, a year raised to $6,150 million and a higher close prove me wrong.
+
+TAKE: Short Snowflake: it rose 8% in five sessions into the report, and each of the three times it did that before, it closed lower.
+THESIS: Snowflake closed higher after 7 of its last 8 reports, and I am calling against that habit. The three reports that followed a five-session gain of 5% or more all closed lower, by 11%, 15% and 18%, and it is up 8% in five sessions now. MongoDB beat and raised last night and was 17% lower in today's session.
+KILL: Snowflake reports third-quarter product revenue of $1,625 million or more and raises its full-year product revenue guide to $6,150 million or more.
+
+## 2026-12-02 — American Eagle (AEO), DOWN 13.1 %, Dec 3 close vs Dec 2 close
+American Eagle DOWN 13.1 %. It closed lower after 9 of its last 11 reports and lost 12 to 14 % on each of the last three. It has gained 27 % in three months. Operating income of $113 million or more with the year raised above $550 million, and a higher close, proves me wrong.
+
+TAKE: Short American Eagle: it closed lower after 9 of its last 11 reports, and after each of the last three by 12 to 14%.
+THESIS: American Eagle closed lower after 9 of its last 11 reports, and its last three reports each cost 12 to 14%. The stock has gained 27% in three months since the last one, so holders have a gain to protect. Analysts cut their estimates twice and raised once in the past four weeks.
+KILL: American Eagle reports third-quarter operating income of $113 million or more and raises the top of its full-year operating income guide above $550 million.
+
+## 2026-12-02 — Netskope (NTSK), DOWN 12.0 %, Dec 3 close vs Dec 2 close
+Netskope DOWN 12.0 %. It has doubled in three months. Three of its four reports since listing were followed by falls of 12 to 21 %, each after a run-in. Rubrik raised every line on Monday and lost 13.6 %. Revenue of $230 million, ARR growth of 27 %, a raised year and a higher close prove me wrong.
+
+TAKE: Short Netskope: it has doubled in three months, and three of its four reports as a public company were followed by falls of 12 to 21%.
+THESIS: Netskope has gained 99% in 63 sessions and 24% in the last 21. Three of its four reports since listing were followed by falls of 12%, 21% and 19%, each after a run-in, and software names that ran into a report closed lower 11 times of 13 in my count. Rubrik, another security name that had run, raised every line on Monday and lost 13.6%.
+KILL: Netskope reports third-quarter revenue of $230 million or more and ARR growth of 27% or more, and raises the midpoint of its full-year revenue guide above $892 million.
