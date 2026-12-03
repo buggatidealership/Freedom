@@ -353,3 +353,31 @@ Netskope DOWN 12.0 %. It has doubled in three months. Three of its four reports 
 TAKE: Short Netskope: it has doubled in three months, and three of its four reports as a public company were followed by falls of 12 to 21%.
 THESIS: Netskope has gained 99% in 63 sessions and 24% in the last 21. Three of its four reports since listing were followed by falls of 12%, 21% and 19%, each after a run-in, and software names that ran into a report closed lower 11 times of 13 in my count. Rubrik, another security name that had run, raised every line on Monday and lost 13.6%.
 KILL: Netskope reports third-quarter revenue of $230 million or more and ARR growth of 27% or more, and raises the midpoint of its full-year revenue guide above $892 million.
+
+## 2026-12-03 — Veeva (VEEV), DOWN 5.0 %, Dec 4 close vs Dec 3 close
+Veeva DOWN 5.0 %, near a coin. It pre-announced on Nov 5 that the quarter meets its guide. Reports outside the chip trade were lower 7 of 9 this week. Revenue of $935 million with the year's revenue and operating income guides raised, and a higher close, proves me wrong.
+
+TAKE: Short Veeva, small: it already said the quarter will meet its guide, and good reports outside security were sold all week.
+THESIS: Veeva said on Nov 5 that it expects to meet or exceed its third-quarter guide, so the quarter is not news. Reports outside the chip trade since Nov 30 were lower 7 times of 9 in my record, three of those still intraday. The stock has lost 11% in 21 sessions and I do not know why.
+KILL: Veeva reports third-quarter revenue of $935 million or more, raises the top of its full-year revenue guide above $3,687 million and raises its full-year non-GAAP operating income guide above $1,640 million.
+
+## 2026-12-03 — Docusign (DOCU), DOWN 9.6 %, Dec 4 close vs Dec 3 close
+Docusign DOWN 9.6 %. Reports outside the chip trade were lower 7 of 9 this week, and Docusign sits within 10 % of its high after a 17 % gain in three months. Revenue of $885 million with the year raised again, and a higher close, proves me wrong.
+
+TAKE: Short Docusign: good reports outside security were sold all week, and it was already 5% lower today with Salesforce.
+THESIS: Reports outside the chip trade since Nov 30 were lower 7 times of 9 in my record, three of those still intraday. Docusign is within 10% of its high after gaining 17% in three months, so it has more to give back than the names already sold. It fell 5% today with Salesforce before reporting.
+KILL: Docusign reports third-quarter revenue of $885 million or more and raises the midpoint of its full-year revenue guide by 0.5% or more.
+
+## 2026-12-03 — SentinelOne (S), DOWN 12.5 %, Dec 4 close vs Dec 3 close
+SentinelOne DOWN 12.5 %. It fell after 9 of its last 11 reports. In August it raised its year the night of a 10 % sector jump and lost 5 %. The security fund is up 12 % today. Revenue of $311 million, ARR growth of 22 %, a raised year and a higher close prove me wrong.
+
+TAKE: Short SentinelOne: it fell after 9 of its last 11 reports. In August it raised its year the night of a 10% sector jump and lost 5%.
+THESIS: SentinelOne closed lower after 9 of its last 11 reports. On Aug 27 the security fund jumped 10%, SentinelOne beat and raised that night, and it lost 5% the next day; today the fund is up 12% and the stock is up 12% in five sessions. Netskope, which reported last night, was 29% higher today, and that is the case against me.
+KILL: SentinelOne reports third-quarter revenue of $311 million or more and ARR growth of 22% or more, and raises the midpoint of its full-year revenue guide above $1.2045 billion.
+
+## 2026-12-03 — Guidewire (GWRE), DOWN 9.0 %, Dec 4 close vs Dec 3 close
+Guidewire DOWN 9.0 %, near a coin. Its last two reports cost 10 % and 20 %. Reports outside the chip trade were lower 7 of 9 this week, and a $1.7 billion purchase can lower its profit guide. ARR of $1,259 million, a raised ARR guide, held profit and a higher close prove me wrong.
+
+TAKE: Short Guidewire, near a coin: its last two reports cost 10% and 20%, and a $1.7 billion purchase now sits on its profit guide.
+THESIS: Guidewire lost 10% and 20% on its last two reports and 8% on the day it agreed to buy hyperexponential for $1.7 billion in cash. A base this far under its high was bought on a met report 8 times of 10 in my record, and I am calling against that on this week's evidence: reports outside chips were lower 7 of 9. A table that raises sales and lowers profit was sold 3 times of 3.
+KILL: Guidewire reports ending ARR of $1,259 million or more, raises the midpoint of its full-year ARR guide above $1,455 million and does not lower its full-year non-GAAP operating income guide.
