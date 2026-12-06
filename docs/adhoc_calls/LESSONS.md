@@ -1456,6 +1456,116 @@ Written 2026-12-04 21:55 UTC. **What was read of LESSONS.md before writing: not 
 - **Alternative reading (H).** There was never a week-long rule. Reports were sold where growth names had bounced hardest and bought where the stock had been marked down into the print or the sector was bid, and my seven-of-nine was those two groups mixed. Against it: Guidewire and Salesforce were marked down and sold; Snowflake had no mark-down and was sold on a 45 % quarter. I have no single variable that sorts the week's fourteen reports, and I say that instead of naming one.
 - **Pending:** the exchange's Dec 4 rows; the cause of the Dec 3 security rally; whether Guidewire's operating income guide moved on a standalone basis (the Sep figure was not extracted); the denominator for the alternative rule; the raised-table cell by month; MQ1 to MQ5; the calls unread; a full read of this file before the next prediction.
 
+## 2026-12-02 (season two result) — Trip.com (TCOM)
+
+Record as given by the user: the stock closed plus 0.73 %. My call as locked: LONG 3.0 %, market S&P 500 UP 0.1 %, confidence 53 %. The user's block gave no market or sector figure; those are mine, and the choice of fund is mine, measured on the exchange's daily rows. Stock 41.31 to 41.61; S&P 500 minus 0.04 %; China internet fund plus 0.18 %. **Right on the company, wrong on the market: called up, the stock beat its sector fund by 0.55 points. The move is inside one point and I count it in no evidence cell.**
+
+Lessons.
+1. WHEN: my table's good and bad legs for a name are both under 4 % and its last eight results days had a median move under 3 %. THEN: I give the side from the fitting cell at confidence 50 to 52 and size 1.0, and I do not present it as a view. RECORD: hits inside one point that carried no information: 7 (Microsoft, hynix, SoftBank, Walmart, Semtech by the tape, Marvell as a miss, Trip.com). Drop it if the next two such names move 4 % or more. It would have changed the size from 3.0 to 1.0 and the confidence from 53 to 51.
+
+Earlier lessons that applied. A de-rated base buys a met line: helped on the sign, not counted, the move is inside the band. A held-up name while its sector fell is a short (2 of 2): pointed the other way and lost by 0.7; I leave it at 2 of 2 and note the miss as inside the band.
+
+Descriptions, not lessons. Transportation ticketing revenue down 1 % on the year; total revenue growth was not extracted, so my scenario letter is not scored. The company reported before the Dec 2 US open, not after the Dec 1 close.
+
+## 2026-12-03 (season two result) — Salesforce (CRM)
+
+Record as given by the user: the stock closed minus 4.93 %. My call as locked: SHORT 9.4 %, market S&P 500 UP 0.1 %, confidence 55 %. The user's block gave no market or sector figure; those are mine, and the choice of fund is mine, measured on the exchange's daily rows. Stock 192.37 to 182.88; S&P 500 plus 0.06 %; software fund plus 1.84 %. **Right on the company, right on the market: called down, the stock did 6.77 points worse than its sector fund.**
+
+Lessons.
+1. WHEN: I short a report I expect to be good (my good case at 0.6 or more). THEN: the size is half the option-implied move. RECORD: half-implied nearer than implied 3 of 3 (Salesforce 4.9 against 9.4, Snowflake 5.1 against 12.7, American Eagle 2.7 against 13.1). Drop it if the full implied move is nearer on two of the next three such hits. It would have changed the size from 9.4 to 4.7.
+2. WHEN: the reason for a side is a count whose cases all fall inside the last five sessions. THEN: it sizes the call and does not side it; the side comes from a cell built over months or the call is stated as a coin. RECORD: week-built side rules 0 of 2 at their next test; on this call the week's count was right, and the next day it lost three of four. Drop it if two week-built counts in a row hold through their next four cases. It would have changed the confidence from 55 to 50; the side would have stood only as a coin.
+
+Earlier lessons that applied. A de-rated base buys a met line: overridden, and the override was right; 8 of 12 now. A table that raises sales and lowers margin is a cut: did not happen, the margin guide was held. The option lean, to calls: wrong, 1 of 4.
+
+Descriptions, not lessons. Revenue $11.6 B; cRPO up 14 %; the year's midpoint raised by $75 M; the 34.3 % margin guide held; fourth-quarter revenue guided to grow 8 to 10 %. My kill line fired on a hit: every gate of the good case was met and the stock fell. Opened 10.4 % lower and closed 4.9 % lower. The call was not read.
+
+## 2026-12-03 (season two result) — Snowflake (SNOW)
+
+Record as given by the user: the stock closed minus 5.07 %. My call as locked: SHORT 12.7 %, market S&P 500 UP 0.1 %, confidence 60 %. The user's block gave no market or sector figure; those are mine, and the choice of fund is mine, measured on the exchange's daily rows. Stock 298.75 to 283.61; S&P 500 plus 0.06 %; software fund plus 1.84 %. **Right on the company, right on the market: called down, the stock did 6.91 points worse than its sector fund.**
+
+Lessons.
+1. WHEN: a name's own results days split cleanly on one measurable set-up (here a five-session gain of 5 % or more before the report: lower 3 of 3, against 7 of 8 higher without it). THEN: that own-name split outranks the name's overall habit, even a habit of 7 of 8. RECORD: 1 of 1 as a call; Snowflake's run-in record is 4 of 4. Drop it if the next own-name split used this way fails. It is the lesson that made this call.
+2. WHEN: I short a report I expect to be good. THEN: half the option-implied move. RECORD: 3 of 3. It would have changed the size from 12.7 to 6.4.
+
+Earlier lessons that applied. An own habit of 7 of 8 governs: overridden, the override was right; the habit is 7 of 9. The run-in count: helped, 14 of 18 pooled after Netskope and SentinelOne went the other way. The option lean, to calls: wrong, 1 of 4.
+
+Descriptions, not lessons. Product revenue $1.68 B, up 45 %; fourth-quarter guide 40 to 41 %; the year raised to $6,232 M; net revenue retention 129 %; remaining performance obligations up 21 % against 30 % a quarter before. Opened 2.6 % higher and closed 5.1 % lower. Why it fell on its fastest quarter I have not verified; the call was not read.
+
+## 2026-12-03 (season two result) — American Eagle (AEO)
+
+Record as given by the user: the stock closed minus 2.67 %. My call as locked: SHORT 13.1 %, market S&P 500 UP 0.1 %, confidence 62 %. The user's block gave no market or sector figure; those are mine, and the choice of fund is mine, measured on the exchange's daily rows. Stock 21.01 to 20.45; S&P 500 plus 0.06 %; retail fund minus 1.06 %. **Right on the company, right on the market: called down, the stock did 1.61 points worse than its sector fund.**
+
+Lessons.
+1. WHEN: a name has closed lower after 9 or more of its last 11 reports. THEN: short, even when the last eight are 6 of 8 and under my 7-of-8 threshold. RECORD: 2 of 3 used this way (American Eagle right; SentinelOne wrong, in a sector whose last two reporters had been bought; Berkshire's 9 of 12 wrong). Drop it if the next two fail. It is the lesson that made this call; the SentinelOne miss gives it its limit: not where the sector's last two reporters were bought.
+2. WHEN: the stock has already lost 5 % or more over the five sessions before the report and I am short. THEN: the size is a quarter of the option-implied move. RECORD: 1 of 1 (13.1 implied, 2.7 realised after a 7 % fall into the report); the Alibaba case of Nov 19 is the same shape. Drop it if the next such short moves more than half the implied. It would have changed the size from 13.1 to about 3.
+
+Earlier lessons that applied. Estimate revisions leaning down: right, 2 of 3 overall. A fall into the report pays for the size, not the sign (Alibaba): held, 2 of 2.
+
+Descriptions, not lessons. Adjusted operating income $115 M against a guide of $110-115 M (GAAP $95 M); the year raised to $550-555 M; fourth-quarter comparable sales guided up high single digits. My kill line fired on a hit. Opened 7.2 % lower and closed 2.7 % lower.
+
+## 2026-12-03 (season two result) — Netskope (NTSK)
+
+Record as given by the user: the stock closed plus 30.76 %. My call as locked: SHORT 12.0 %, market S&P 500 UP 0.1 %, confidence 62 %. The user's block gave no market or sector figure; those are mine, and the choice of fund is mine, measured on the exchange's daily rows. Stock 28.32 to 37.03; S&P 500 plus 0.06 %; security fund plus 11.45 %. **Wrong on the company, right on the market: called down, the stock beat its sector fund by 19.31 points. My worst call of the season.**
+
+Lessons.
+1. WHEN: the two most recent reporters in the name's own sector fund were bought on their reports and sit within 5 % of their highs. THEN: a run-up into the report does not side a short; the side is long with the sector. RECORD: 2 of 2 (Netskope, SentinelOne), both shorted by me. Drop it if the next such name closes lower. It would have changed this call to LONG: Zscaler and Palo Alto were at or near their highs after their reports, and I wrote that down as the case against me.
+2. WHEN: a count of mine pools names from one industry and I apply it to a name in a different group that is trading on its own news. THEN: I check the count inside that group first; if the group has no cases, the count is not an input. RECORD: the run-in count was built on software and storage names; inside security it is 4 of 7 (Rubrik 4 of 5, Netskope's own three included in the pooled 14 of 18 are its own). Drop it if the group count and the pooled count agree on the next five. It would have lowered the confidence from 62 to 50.
+
+Earlier lessons that applied. A gain of 8 % or more over five sessions takes the long side away: hurt, 14 of 18. After a sector-fund gain of 10 % in five sessions a raised table does not side a long: hurt, 2 of 4 with SentinelOne. Three of four own reports sold: hurt, 3 of 5.
+
+Descriptions, not lessons. Revenue $233 M against a guide of $227-229 M; ARR up 27 %; net new ARR up 30 %; the year raised to $899-901 M. The security fund had its largest one-day gain since 2019 on the same day; I searched for the cause and did not find it. Opened 11.3 % higher and closed 30.8 % higher.
+
+## 2026-12-04 (season two result) — Veeva (VEEV)
+
+Record as given by the user: the stock closed plus 2.67 %. The exchange's rows give 267.48 to 274.73, which is plus 2.71 %; the user's figure is the record and I could not reconcile the 0.04 points. My call as locked: SHORT 5.0 %, market S&P 500 DOWN 0.1 %, confidence 57 %. The user's block gave no market or sector figure; those are mine, and the choice of fund is mine, measured on the exchange's daily rows. S&P 500 minus 1.47 %; software fund minus 1.30 %. **Wrong on the company, right on the market: called down, the stock beat its sector fund by about 4 points on a day the index lost 1.5 %.**
+
+Lessons.
+1. WHEN: the company has said before the report that the quarter will 'meet or exceed' its guide. THEN: I price a pass above the top of the guide at 0.6 or more and take the long side; a passed bar is not a landed-on one. RECORD: passed pre-announced bars bought 4 of 4 (hynix, Shell, Berkshire, Veeva); this wording 1 of 1. Drop it if the next such wording is followed by a quarter inside the guide. It would have changed this call to LONG.
+2. WHEN: my only reason for a side is a count from the last five sessions. THEN: it does not side the call. RECORD: 0 of 2 at the next test. It would have removed my reason for the short.
+
+Earlier lessons that applied. A pre-announced number landed on is not re-paid: misfiled, it was passed; hurt. A first reaction is not the result: held, the stock opened 8.9 % lower and closed higher, 13 of 14.
+
+Descriptions, not lessons. Revenue $953.4 M against a guide of $932-935 M; the year raised to $3,714-3,717 M and operating income to about $1,662 M. My kill line fired and told the truth. Why it opened 9 % lower I have not verified; the call was not read.
+
+## 2026-12-04 (season two result) — Docusign (DOCU)
+
+Record as given by the user: the stock closed plus 15.07 %. My call as locked: SHORT 9.6 %, market S&P 500 DOWN 0.1 %, confidence 58 %. The user's block gave no market or sector figure; those are mine, and the choice of fund is mine, measured on the exchange's daily rows. Stock 76.72 to 88.28; S&P 500 minus 1.47 %; software fund minus 1.30 %. **Wrong on the company, right on the market: called down, the stock beat its sector fund by 16.37 points.**
+
+Lessons.
+1. WHEN: the stock fell 4 % or more on the day before its report with no news of its own, because a sibling's report was sold. THEN: that fall is not a reason to short; if the company raised at its last report, the side is long. RECORD: eve falls of 3 % or more with no own news were followed by a higher close 3 of 5 (PepsiCo, Take-Two, Docusign higher; Levi's, Hims lower); the borrowed-from-a-sibling kind, 1 of 1. Drop it if the next two such names close lower. It would have changed this call.
+2. WHEN: I could not extract the company's own guide for the quarter. THEN: I do not write gates from last quarter's figure and call the result a view; the confidence is 50. RECORD: 0 of 1. Drop it if the next such call hits. It would have lowered the confidence from 58 to 50.
+
+Earlier lessons that applied. A count from the last five sessions does not side a call: not followed, hurt, 0 of 2. Four calls on one side are one call: stated at the lock and not acted on.
+
+Descriptions, not lessons. Revenue $896.9 M, up 9.6 %; the year's ARR growth, revenue and operating margin guides raised; the release speaks of 'increased confidence in our ability to accelerate growth'. My kill line fired and told the truth.
+
+## 2026-12-04 (season two result) — SentinelOne (S)
+
+Record as given by the user: the stock closed plus 19.98 %. My call as locked: SHORT 12.5 %, market S&P 500 DOWN 0.1 %, confidence 60 %. The user's block gave no market or sector figure; those are mine, and the choice of fund is mine, measured on the exchange's daily rows. Stock 26.58 to 31.89; S&P 500 minus 1.47 %; security fund plus 2.12 %. **Wrong on the company, right on the market: called down, the stock beat its sector fund by 17.86 points.**
+
+Lessons.
+1. WHEN: my own 'against me' list holds a result from the same sector dated the same day. THEN: that item takes the side. RECORD: 1 of 1 here; with the alternative-is-the-forecast cases, 8. Netskope's 29 % gain that day was in my document as 'the case against me'. Drop it if the next such item points the wrong way. It would have changed this call to LONG.
+2. WHEN: the two most recent reporters in the name's sector fund were bought on their reports. THEN: neither a run-up nor the name's own poor record sides a short. RECORD: 2 of 2 (Netskope, SentinelOne). It would have changed this call.
+3. WHEN: I lean on one earlier day that looks like today (here Aug 27: a 10 % sector jump, a raise that night, minus 5 % the next day). THEN: it is one case and gets no weight against a same-day result from the sector. RECORD: 1 of 2 now. Drop the ban if single look-alike days hold on the next three uses.
+
+Earlier lessons that applied. An own record of 9 of 11 lower: hurt, 9 of 12. The run-in count: hurt, 14 of 18. The sector fund the day after a one-day gain of 6 % or more, higher 8 of 12: held, it rose 2.1 %.
+
+Descriptions, not lessons. Revenue $314.7 M, up 22 %; ARR $1.276 B, up 21 %; 'record third-quarter net new ARR'; the year raised to $1.209 B. By my letter the report was the middle case (ARR growth one point under my leg) and it was bought. The call was not read.
+
+## 2026-12-04 (season two result) — Guidewire (GWRE)
+
+Record as given by the user: the stock closed minus 7.86 %. The exchange's rows give 151.10 to 139.09, which is minus 7.95 %; the user's figure is the record and I could not reconcile the 0.09 points. My call as locked: SHORT 9.0 %, market S&P 500 DOWN 0.1 %, confidence 57 %. The user's block gave no market or sector figure; those are mine, and the choice of fund is mine, measured on the exchange's daily rows. S&P 500 minus 1.47 %; software fund minus 1.30 %. **Right on the company, right on the market: called down, the stock did about 6.6 points worse than its sector fund.**
+
+Lessons.
+1. WHEN: the company has signed a cash purchase since its last report, in its own 8-K, large enough to move the year's profit. THEN: I treat the next guide as a table that adds sales and loses profit, and short it, even from a base 25 % or more under the high. RECORD: such tables sold 4 of 4 (Home Depot, NetApp, Guidewire; PayPal the mirror, bought); a cut line resting on a dated item in the company's own filing has happened 2 of 2 (Home Depot's one-off, Guidewire's purchase), against 0 of 8 for cut lines I built from my own reading. Drop it if the next signed purchase is followed by a higher close on the report. It is the lesson that made this call.
+2. WHEN: the name's last two results days each lost 10 % or more. THEN: a low base does not side a long. RECORD: 3 of 3 with MongoDB and Rubrik. Drop it if the next two such names close up.
+
+Earlier lessons that applied. A de-rated base buys a met line: overridden, the override was right; 8 of 12. A count from the last five sessions does not side a call: the count was my stated override and it was right here and wrong on the other three the same day; the hit belongs to lesson 1.
+
+Descriptions, not lessons. ARR $1,262 M against a guide of $1,253-1,259 M; the year's ARR guide held; the year's revenue guide lowered to $1,698-1,718 M from $1,707-1,727 M; the purchase closes in December and is estimated to add $50 M of revenue and take about $15 M off non-GAAP operating income.
+
+**The market line, these nine.** Dec 2: UP 0.1 % called, minus 0.04 %, wrong. Dec 3: UP 0.1 % called, plus 0.06 %, right. Dec 4: DOWN 0.1 % called, minus 1.47 %, right in direction and 1.4 points short. Three days, three coin inputs; 4 of 6 on this line. A description, not a lesson: I have no counted input for the index and the 1.5 % fall on Dec 4 was not in anything I looked at.
+
 ## Trust calibration (standing section; updated at every grading)
 
 The asset is not the hit rate, it is the record of *which kind of call* can be trusted and by how much. `CALIBRATION.csv` holds one row per call (side, size, P(up), realised move, hit/miss); this section states the rule that reads it. A future session starts from this section and the standing lessons, not from pretraining priors.
