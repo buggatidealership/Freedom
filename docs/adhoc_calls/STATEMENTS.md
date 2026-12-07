@@ -381,3 +381,24 @@ Guidewire DOWN 9.0 %, near a coin. Its last two reports cost 10 % and 20 %. Repo
 TAKE: Short Guidewire, near a coin: its last two reports cost 10% and 20%, and a $1.7 billion purchase now sits on its profit guide.
 THESIS: Guidewire lost 10% and 20% on its last two reports and 8% on the day it agreed to buy hyperexponential for $1.7 billion in cash. A base this far under its high was bought on a met report 8 times of 10 in my record, and I am calling against that on this week's evidence: reports outside chips were lower 7 of 9. A table that raises sales and lowers profit was sold 3 times of 3.
 KILL: Guidewire reports ending ARR of $1,259 million or more, raises the midpoint of its full-year ARR guide above $1,455 million and does not lower its full-year non-GAAP operating income guide.
+
+## 2026-12-07 — Toll Brothers (TOL), DOWN 5.0 %, Dec 8 close vs Dec 7 close
+Toll Brothers DOWN 5.0 %. Hovnanian, which has the same quarter, said on Dec 3 that rates forced discounts late and that it expects a loss now. Toll's first guide for next year faces a street that has earnings up 8 %. A margin guide of 26.0 % with deliveries of 11,000, and a higher close, proves me wrong.
+
+TAKE: Short Toll: a builder with the same quarter said rates forced discounts late; Toll's first guide for next year will show thinner margins.
+THESIS: Hovnanian reported the same August-to-October quarter on Dec 3: its margin missed its own guide because rising mortgage rates forced incentives late in the quarter, and it expects a loss this quarter. Toll gives its first guide for fiscal 2027 tonight, and the street has earnings up 8%. Toll has closed lower after 6 of its last 8 reports, and both of its last two December guides were sold.
+KILL: Toll guides fiscal 2027 adjusted home sales gross margin at 26.0 % or more and fiscal 2027 deliveries with a midpoint of 11,000 homes or more.
+
+## 2026-12-08 — AutoZone (AZO), DOWN 3.2 %, Dec 8 close vs Dec 7 close
+AutoZone DOWN 3.2 %, close to a coin. It fell after 6 of its last 8 reports and is up about 27 % since September on a promise of faster sales. Both rivals were sold on their reports. Domestic same-store sales of 3.0 % with EPS of $36.06, and a higher close, proves me wrong.
+
+TAKE: Short AutoZone, small: it has fallen after 6 of its last 8 reports and is up 27% since the last one; both rivals were sold on theirs.
+THESIS: AutoZone closed lower after 6 of its last 8 reports, including two that beat on earnings. It has gained about 27% since the low before its September report, on a promise that sales would speed up from 1.6%. O'Reilly and Advance were both sold on their latest reports.
+KILL: AutoZone reports domestic same-store sales growth of 3.0 % or more and diluted EPS of $36.06 or more.
+
+## 2026-12-08 — GameStop (GME), DOWN 4.0 %, first close after the release vs the close before it (Dec 9 vs Dec 8 as written)
+GameStop DOWN 4.0 %, a coin. The report will show gains on eBay shares and bitcoin as of Oct 31. Both have since fallen, by about $0.68 billion together, and the stock has not followed. A raised EBITDA outlook above $650 million, and a higher close, proves me wrong.
+
+TAKE: Short GameStop, a coin: its report will show gains on eBay shares and bitcoin as of Oct 31; both have since fallen by $0.7 billion.
+THESIS: GameStop's quarter closed on Oct 31 with eBay at $121.64 and bitcoin at 77,435; they are now $109 and 47,600, a loss of about $0.68 billion on what it held in August. The stock is 9% under its high and has not moved with either. I have no counted cell for this name, so this is a coin with a reason.
+KILL: GameStop raises its fiscal 2026 adjusted EBITDA outlook above $650 million.
