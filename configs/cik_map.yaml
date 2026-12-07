@@ -62,7 +62,7 @@ tickers:
   NOW: {cik: 1373715, title: 'ServiceNow, Inc.'}
   NVDA: {cik: 1045810, title: NVIDIA CORP}
   ORCL: {cik: 1341439, title: ORACLE CORP}
-  OURA: {cik: 2133022, title: Oura Inc.}
+  PANW: {cik: 1327567, title: Palo Alto Networks Inc}
   PLTR: {cik: 1321655, title: Palantir Technologies Inc.}
   QCOM: {cik: 804328, title: QUALCOMM INC/DE}
   QNT: {cik: 2110105, title: Quantinuum Inc.}
