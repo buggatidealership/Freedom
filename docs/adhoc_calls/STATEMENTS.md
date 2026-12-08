@@ -402,3 +402,31 @@ GameStop DOWN 4.0 %, a coin. The report will show gains on eBay shares and bitco
 TAKE: Short GameStop, a coin: its report will show gains on eBay shares and bitcoin as of Oct 31; both have since fallen by $0.7 billion.
 THESIS: GameStop's quarter closed on Oct 31 with eBay at $121.64 and bitcoin at 77,435; they are now $109 and 47,600, a loss of about $0.68 billion on what it held in August. The stock is 9% under its high and has not moved with either. I have no counted cell for this name, so this is a coin with a reason.
 KILL: GameStop raises its fiscal 2026 adjusted EBITDA outlook above $650 million.
+
+## 2026-12-08 — Lululemon (LULU), UP 5.6 %, Dec 9 close vs Dec 8 close
+Lululemon UP 5.6 %, close to a coin. It guided to a 10 % sales fall and called the guide prudent; the stock is 55 % under its high and lost 13 % in a month. A new chief executive reports for the first time. A full-year EPS midpoint under $9.55, and a lower close, proves me wrong.
+
+TAKE: Long Lululemon, close to a coin: it told us sales fall 10%, the stock lost 13% in a month, and the bar is its own low guide.
+THESIS: Lululemon guided in September to a sales fall of 10% to 11% and earnings of $0.93 to $0.98, and called that guide prudent. The stock is 55% under its high and fell 13% in 21 sessions into the report. The risk is the new chief executive, in her first report, lowering the year.
+KILL: Lululemon lowers the midpoint of its full-year EPS range below $9.55, withdraws the full-year guide, or reports third-quarter EPS under $0.93 before any new tariff refund.
+
+## 2026-12-08 — Synopsys (SNPS), DOWN 4.5 %, Dec 9 close vs Dec 8 close
+Synopsys DOWN 4.5 %, close to a coin. It gives its first fiscal 2027 targets while chip stocks are breaking: the chip fund is 18 % under its 50-day average. It fell after 6 of its last 8 reports. Revenue of $2,580 million with a 2027 midpoint of $10,690 million, and a higher close, proves me wrong.
+
+TAKE: Short Synopsys, close to a coin: it sets next year's targets while chip stocks are breaking, and it fell after 6 of its last 8 reports.
+THESIS: Synopsys sells design software to chip makers and gives its first targets for fiscal 2027 tonight. The chip fund is 18% under its 50-day average and Nvidia has lost 31% in 21 sessions, so its customers are under pressure while it sets the year. The stock closed lower after 6 of its last 8 reports and rose 2% today into this one.
+KILL: Synopsys reports fourth-quarter revenue of $2,580 million or more and non-GAAP EPS of $4.16 or more, and guides fiscal 2027 revenue with a midpoint of $10,690 million or more.
+
+## 2026-12-08 — Casey's (CASY), DOWN 4.4 %, Dec 9 close vs Dec 8 close
+Casey's DOWN 4.4 %, close to a coin. It fell after 7 of its last 9 December reports, and 14 % in September on a beat with no raise. The stock has regained about 14 % since. EPS of $5.78 with the EBITDA outlook raised above 8 to 10 %, and a higher close, proves me wrong.
+
+TAKE: Short Casey's, small: it fell after 7 of its last 9 December reports, and 14% last time on a big beat with no raise.
+THESIS: Casey's closed lower after 7 of its last 9 December reports, including last year's, when it raised its outlook. In September it beat by 12% and fell 14% because the outlook stayed put; the stock has regained about 14% since. Analysts cut this quarter three times in four weeks.
+KILL: Casey's reports diluted EPS of $5.78 or more and raises its fiscal 2027 EBITDA growth outlook above 8 % to 10 %.
+
+## 2026-12-08 — AeroVironment (AVAV), DOWN 8.0 %, Dec 9 close vs Dec 8 close
+AeroVironment DOWN 8.0 %. Its December report has closed lower seven years running. The quarter straddles the government's year-end and the year's guide leans on the second half. Non-GAAP EPS of $0.46 with the year's ranges held, and a higher close, proves me wrong.
+
+TAKE: Short AeroVironment: its December report has closed lower seven years running, and its year leans on the second half.
+THESIS: AeroVironment's December report closed lower in each of the last seven years, by 2% to 28%. This quarter straddles the US government's year-end, when awards slip, and the company's guide needs well over half the year's revenue in the second half. The stock is 74% under its high, so a clean quarter would hurt me.
+KILL: AeroVironment reports second-quarter non-GAAP EPS of $0.46 or more and holds or raises its fiscal 2027 revenue and non-GAAP EPS ranges.
