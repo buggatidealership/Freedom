@@ -430,3 +430,17 @@ AeroVironment DOWN 8.0 %. Its December report has closed lower seven years runni
 TAKE: Short AeroVironment: its December report has closed lower seven years running, and its year leans on the second half.
 THESIS: AeroVironment's December report closed lower in each of the last seven years, by 2% to 28%. This quarter straddles the US government's year-end, when awards slip, and the company's guide needs well over half the year's revenue in the second half. The stock is 74% under its high, so a clean quarter would hurt me.
 KILL: AeroVironment reports second-quarter non-GAAP EPS of $0.46 or more and holds or raises its fiscal 2027 revenue and non-GAAP EPS ranges.
+
+## 2026-12-09 — Broadcom (AVGO), UP 4.5 %, Dec 10 close vs Dec 9 close
+Broadcom UP 4.5 %, close to a coin. It is 35 % under its high and fell 8 % in five sessions into the report. It guided revenue to $34.8 billion. In my record a raise from this far down is bought 7 times in 10. A first-quarter guide under $36.0 billion, and a lower close, proves me wrong.
+
+TAKE: Long Broadcom, near a coin: 35% under its high and down 8% in a week, and in my record a raise from this far down is bought 7 times in 10.
+THESIS: Broadcom is 35% under its June high and fell 8% in the five sessions before its report, along with the chip sector. It guided this quarter's revenue to about $34.8 billion with AI chip revenue of $21.7 billion, and the customer financing deal it filed on Oct 27 was bought at the time. In my record a raise from this far down inside the chip trade is bought 7 times in 10.
+KILL: Broadcom guides first-quarter revenue under $36.0 billion, or non-GAAP operating margin under 64 %, or reports fourth-quarter revenue under $34.8 billion.
+
+## 2026-12-09 — Adobe (ADBE), DOWN 4.0 %, Dec 10 close vs Dec 9 close
+Adobe DOWN 4.0 %. Its own target needs about $0.78 billion of new recurring revenue this quarter, twice last quarter's. A new chief executive sets next year's targets tonight. The stock fell after 6 of its last 8 reports. Ending ARR of $28.28 billion with a 2027 growth target of 10 %, and a higher close, proves me wrong.
+
+TAKE: Short Adobe: its own subscription target needs about twice last quarter's new business, and a brand-new chief sets next year's goals.
+THESIS: Adobe told investors in September that its recurring revenue would end the year 10.2% higher. By its own quarterly figures that needs about $0.78 billion of new recurring revenue this quarter, against $0.40 billion last quarter. A chief executive who took over on Dec 1 gives the first targets for next year tonight, and the stock closed lower after 6 of its last 8 reports.
+KILL: Adobe reports Total Adobe ending ARR of $28.28 billion or more and fourth-quarter revenue of $6.80 billion or more, and targets fiscal 2027 ending ARR growth of 10 % or more.
