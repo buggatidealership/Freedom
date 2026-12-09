@@ -444,3 +444,17 @@ Adobe DOWN 4.0 %. Its own target needs about $0.78 billion of new recurring reve
 TAKE: Short Adobe: its own subscription target needs about twice last quarter's new business, and a brand-new chief sets next year's goals.
 THESIS: Adobe told investors in September that its recurring revenue would end the year 10.2% higher. By its own quarterly figures that needs about $0.78 billion of new recurring revenue this quarter, against $0.40 billion last quarter. A chief executive who took over on Dec 1 gives the first targets for next year tonight, and the stock closed lower after 6 of its last 8 reports.
 KILL: Adobe reports Total Adobe ending ARR of $28.28 billion or more and fourth-quarter revenue of $6.80 billion or more, and targets fiscal 2027 ending ARR growth of 10 % or more.
+
+## 2026-12-10 — Ciena (CIEN), DOWN 6.5 %, Dec 10 close vs Dec 9 close
+Ciena DOWN 6.5 %, close to a coin. Its last three reports were beats with raises and each closed 10 to 14 % lower. It gave next year's figures in September, so repeating them is not news. Against me: its December report rose in 7 of 9 years. A higher close on a met guide proves me wrong.
+
+TAKE: Short Ciena, near a coin: its last three reports were beats with raises and each closed 10% to 14% lower. I do not buy the fourth.
+THESIS: Ciena beat and raised at each of its last three reports and closed 10% to 14% lower every time, the last from 43% under its high. It already told investors in September what next year looks like, so repeating it is not news, and its outlook assumes laser supply stays stable while the laser makers say they are sold out further ahead. Against me, its December report closed higher in 7 of the last 9 years.
+KILL: Ciena reports fourth-quarter revenue of $1.75 billion or more with adjusted gross margin of 45 % or more, and guides fiscal 2027 revenue growth of 30 % or more with adjusted operating margin of 25 % or more.
+
+## 2026-12-10 — Birkenstock (BIRK), UP 5.2 %, Dec 10 close vs Dec 9 close
+Birkenstock UP 5.2 %, close to a coin. It raised its year in August and has since fallen 20 %, to a third under its high. Last year a weak dollar cut its targets; now the euro is 1.09 against 1.16, which helps. A growth target under 13 %, and a lower close, proves me wrong.
+
+TAKE: Long Birkenstock, near a coin: a third under its high, it raised its year in August, and the dollar now flatters next year's euro numbers.
+THESIS: Birkenstock raised its year in August and the stock has since fallen about 20%, to a third under its high, with other shoe names. Last December its targets were cut down by a weak dollar and the stock lost 11%; today the euro is at 1.09 against 1.16 a year ago, which lifts next year's reported sales and margin. In my record a company this far under its high that meets its numbers is bought 8 times in 12.
+KILL: Birkenstock guides fiscal 2027 constant-currency revenue growth under 13 % at its low end, or adjusted EBITDA margin under 30 %, or reports fourth-quarter revenue under EUR 590 million.
