@@ -1610,6 +1610,91 @@ Written 2026-12-09 21:55 UTC. **What was read of LESSONS.md before writing: all 
 - **What this does to today's four locks, which stand unrevised.** Broadcom UP rests on the deep-base cell, which this round supports. Birkenstock UP rests on the de-rated cell, which this round supports. Ciena DOWN was called against its own December count, which lesson 1 allows, but it is a short on a past-reaction count without a filing-based cut line, which lesson 2 says not to make. Adobe DOWN has a filing-based cut line; Lululemon's new chief cut the year and was bought, which is one case against its second reason.
 - **Pending:** the exchange's Dec 8 and Dec 9 rows for all five names; GameStop's second exhibit and 10-Q; Broadcom, Adobe, Ciena and Birkenstock on the Dec 10 close; the denominator for the alternative rule; the raised-table cell by month; a running count of all-measured calls; MQ1 to MQ5; the calls unread.
 
+## 2026-12-10 (season two result) — Toll Brothers (TOL)
+
+Record as given by the user: the stock closed minus 5.48 %. My call as locked: SHORT 5.0 %, market S&P 500 UP 0.2 %, confidence 62 %. The user's block gave no market or sector figure; those are mine, from one vendor's daily rows, and the choice of fund is mine; the exchange's own rows were refused when I tried again on Dec 10. Stock 144.64 to 136.71; S&P 500 plus 0.48 %; home construction fund minus 1.92 %. **Right on the company, right on the market: called down, the stock did 3.56 points worse than its sector fund.**
+
+Lessons.
+1. WHEN: a company with the same fiscal quarter reported within the past week and said a shared selling condition or input cost got worse late in the quarter, and the larger peers did not move on that report. THEN: short the next reporter, with confidence 65 to 70 and not 62. RECORD: 3 of 3 (Ambarella, NetApp, Toll). Drop it if the next such reporter holds its guide and closes higher. It would have changed the confidence; it is the lesson that made this call.
+
+Earlier lessons that applied. A cut line resting on a dated item in a filing: helped, the named line was cut; 4 of 4 with AutoZone. Size at the full option-implied move when I expect a cut: did not decide; 5.0 called was nearer than the 7.2 implied.
+
+Descriptions, not lessons. Adjusted gross margin 25.3 % against a 26.0 % guide; contracts 2,217 homes against 2,598; fiscal 2027 deliveries guided to 8,500-9,500 against 10,484 delivered. Opened 4.8 % lower. The call was not read.
+
+## 2026-12-10 (season two result) — AutoZone (AZO)
+
+Record as given by the user: the stock closed minus 6.74 %. My call as locked: SHORT 3.2 %, market S&P 500 UP 0.2 %, confidence 56 %. The user's block gave no market or sector figure; those are mine, from one vendor's daily rows, and the choice of fund is mine. Stock 3,237.06 to 3,018.95; S&P 500 plus 0.48 %; retail fund minus 0.59 %. **Right on the company, right on the market: called down, the stock did 6.15 points worse than its sector fund.** By my rubric the hit is luck: the good case printed and my kill line fired.
+
+Lessons.
+1. WHEN: a stock has regained 20 % or more since the close after its last report, on a promise the company made there. THEN: short, and size at the full option-implied move, not half. RECORD: 1 of 1 at 20 % or more (AutoZone: 6.4 implied, 6.74 realised, 3.2 called). Casey's, at 14 %, was paid for its report, so the line is 20 % and not lower. Drop it if the next such name closes higher on a kept promise. It would have changed the size from 3.2 to 6.4.
+
+Earlier lessons that applied. Peer-print lead: helped, 5 of 7. Half the implied move on a short of a report I expect to be good: hurt on size, 3 of 4. A kill line on the good case: fired on a hit, the fifth time; it tells nothing on a reaction short.
+
+Descriptions, not lessons. Domestic same-store sales plus 3.5 %; EPS $37.51 against $31.04; nearly all of the gross margin gain was the LIFO lap. Opened 3.1 % higher and closed on its low. The call was not read.
+
+## 2026-12-10 (season two result) — GameStop (GME)
+
+Record as given by the user: the stock closed minus 0.31 %. My call as locked: SHORT 4.0 %, market S&P 500 UP 0.1 %, confidence 56 %. The user's block gave no market or sector figure; those are mine, from one vendor's daily rows, and the choice of fund is mine. Stock 25.41 to 25.33; S&P 500 plus 0.01 %; retail fund plus 1.12 %. **Right on the company, right on the market: called down, the stock did 1.43 points worse than its sector fund.** The move is inside one point and I count it in no evidence cell.
+
+Lessons.
+1. WHEN: I have no counted cell for a name and its last two releases carry no outlook sentence. THEN: size 1.0 and confidence 50 to 51; I say it is a coin. RECORD: hits inside the one-point band that carried no information: 8. Drop it if the next two such names move 4 % or more. It would have changed the size from 4.0 to 1.0 and the confidence from 56 to 51.
+2. WHEN: the exchange calendar's hour for a report disagrees with the acceptance hour of the company's last two results filings. THEN: I take the filings' hour for the grading window. RECORD: 1 of 1 (the calendar said before the Dec 8 open; the filing came at 21:52 UTC that evening). No drop condition: a checking rule. It would have set the window right at the lock.
+
+Earlier lessons that applied. A move inside one point goes in no cell: applied.
+
+Descriptions, not lessons. The release has no outlook sentence and no step on the eBay proposal; operating income $163.7 M against $41.3 M. The second exhibit and the 10-Q were not read.
+
+## 2026-12-10 (season two result) — Lululemon (LULU)
+
+Record as given by the user: the stock closed plus 3.66 %. My call as locked: LONG 5.6 %, market S&P 500 UP 0.1 %, confidence 52 %. The user's block gave no market or sector figure; those are mine, from one vendor's daily rows, and the choice of fund is mine. Stock 96.12 to 99.64; S&P 500 plus 0.01 %; retail fund plus 1.12 %. **Right on the company, right on the market: called up, the stock beat its sector fund by 2.54 points.** By my rubric the hit is luck: the year was cut and my kill line fired.
+
+Lessons.
+1. WHEN: a company's guided EPS range contains one-off items already booked (here tariff refunds). THEN: I write every gate and kill leg on the range without them, and check the new range the same way. RECORD: missed 2 of 2 (Levi's in October, Lululemon). No drop condition: a checking rule. It would have changed my reading of the report from 'midpoint a little lower' to 'the year cut by about $0.70 before refunds'; it would not have changed the side.
+2. WHEN: my reason for a long is that a flagged negative has not got worse, and the company publishes nothing between reports to check it. THEN: I have not tested the condition; the confidence is 50. RECORD: 1 of 1 (holiday sales were guided down 14 to 17 % after 10 to 11 %). Drop it if the next two untested flags turn out not to have worsened. It would have changed the confidence from 52 to 50.
+
+Earlier lessons that applied. A flagged negative, not worsened, lowers the bar: not tested, it had worsened; still 8 of 9. Flagged and worsened is sold: hurt, 2 of 3 now. A new chief's first report moves the target: happened, 2 of 4. A first reaction is not the result: held, opened 3.1 % lower and closed higher, 16 of 17.
+
+Descriptions, not lessons. EPS $1.74 including $0.56 of refunds; the year's range $9.34-9.59 including $1.43 of refunds; the footwear line is being closed. Why a cut year was bought I have not verified; the call was not read.
+
+## 2026-12-10 (season two result) — Synopsys (SNPS)
+
+Record as given by the user: the stock closed plus 8.94 %. My call as locked: SHORT 4.5 %, market S&P 500 UP 0.1 %, confidence 58 %, with a second line of 2.0 points worse than Cadence and Arm. The user's block gave no market or sector figure; those are mine, from one vendor's daily rows, and the choice of fund is mine. Stock 419.81 to 457.33; S&P 500 plus 0.01 %; software fund minus 1.38 %; the two-name basket plus 3.31 %. **Wrong on the company, right on the market: called down, the stock beat its sector fund by 10.32 points and its basket by 5.63.**
+
+Lessons.
+1. WHEN: my only reason to short a name inside the AI chip trade is the ban on longs while the chip fund is under its 50-day average. THEN: that is not a short cell; the side comes from the company's last report, and a raise there plus a buyback since is a long. RECORD: good reports in that state closed up 3 of 5 (Dell, Marvell, Synopsys up; Semtech, Credo down). Drop it if the next two close down. It would have changed this call to LONG.
+2. WHEN: the event includes first targets for a new fiscal year. THEN: I open the company's own news page for an investor day or target given since the last report, and gate on that figure; if I have not, the confidence is 50. RECORD: bar errors from a company-given line I did not find: 3 (Nvidia, Semtech, Synopsys). No drop condition: a checking rule. It would have moved my good-case line from $10,690 M to about $11,150 M and my confidence to 50.
+
+Earlier lessons that applied. The residual line is a second coin: wrong, 5 of 11. An own record of 6 of 8 lower, under threshold: used beside the cell and lost.
+
+Descriptions, not lessons. Revenue $2.612 B; non-GAAP EPS $4.42; fiscal 2027 revenue target $11.1-11.2 B, 'consistent with guidance provided at Investor Day'; backlog about $14 B. The call was not read.
+
+## 2026-12-10 (season two result) — Casey's (CASY)
+
+Record as given by the user: the stock closed plus 2.42 %. My call as locked: SHORT 4.4 %, market S&P 500 UP 0.1 %, confidence 56 %. The user's block gave no market or sector figure; those are mine, from one vendor's daily rows, and the choice of fund is mine. Stock 720.50 to 737.91; S&P 500 plus 0.01 %; retail fund plus 1.12 %. **Wrong on the company, right on the market: called down, the stock beat its sector fund by 1.30 points.**
+
+Lessons.
+1. WHEN: the cell that would pick my side is a count of the company's own results days in one calendar month. THEN: it sets the size only. The side comes from what the company did at its last four reports; four beats of 10 % or more and a raise at this report a year ago is a long. RECORD: as the deciding cell 0 of 2 (Casey's, AeroVironment). Reviewed if the next five such counts would have been right four times. It would have changed this call to LONG.
+2. WHEN: a stock has regained under 20 % since its last report. THEN: the 'kept promise is not paid' rule does not apply. RECORD: 1 of 2 across both cases; 1 of 1 at 20 % or more, 0 of 1 under it. It would have removed my second reason.
+
+Earlier lessons that applied. Estimate cuts leaning down: wrong, 2 of 4. A raised table outside the AI trade is bought: held, 25 of 36, and I called against it. A first reaction is not the result: held, opened 4.3 % lower and closed higher.
+
+Descriptions, not lessons. EPS $5.95; EBITDA outlook raised to growth of 10 to 12 %; fuel margin 43.5 cents after 47.8. My locked text said 'about 17 % higher since' September in one line; the figure is about 14 %.
+
+## 2026-12-10 (season two result) — AeroVironment (AVAV)
+
+Record as given by the user: the stock closed plus 33.84 %. My call as locked: SHORT 8.0 %, market S&P 500 UP 0.1 %, confidence 64 %. The user's block gave no market or sector figure; those are mine, from one vendor's daily rows, and the choice of fund is mine. Stock 104.64 to 140.05; S&P 500 plus 0.01 %; aerospace and defence fund plus 2.07 %. **Wrong on the company, right on the market: called down, the stock beat its sector fund by 31.77 points. My worst call of the season.**
+
+Lessons.
+1. WHEN: my 'against me' list holds all three of these: the stock is 50 % or more under its high, its last two reports were bought, and its last release shows a record backlog with bookings above sales. THEN: that list is the call; long. RECORD: 1 of 1 for this set; my own alternative or against-me list was the outcome 9 times. Drop it if the next such name closes lower. It would have changed this call to LONG.
+2. WHEN: the cell that would pick my side is a calendar-month count, even with five cases and a mechanism. THEN: it does not pick the side, and no call resting on one carries confidence above 55. RECORD: 0 of 2 as the deciding cell. It would have changed the side, or at the least the confidence from 64 to 50.
+3. WHEN: the street's estimates for the quarter span a factor of four or more (here $0.22 to $1.02). THEN: nobody has the number, I do not have it either, and the size is the option-implied move on whichever side the company's own last report points to. RECORD: 1 of 1. Drop it if the next such name moves under half the implied. It would have changed the size, not the side by itself.
+
+Earlier lessons that applied. A base 25 % or more under the high buys a met or beaten report: held, 9 of 13, and I listed it against myself. Seasonal cells need five cases and a mechanism: met, and wrong; replaced by lesson 2.
+
+Descriptions, not lessons. Non-GAAP EPS $0.89; the year raised on every line; bookings $1.2 B; funded backlog $2.0 B, up 80 %. Opened 17.6 % higher and extended.
+
+**The market line, these seven.** Dec 8 window: UP 0.2 % called, plus 0.48 %. Dec 9 window: UP 0.1 % called, plus 0.01 %. Right both times, 6 of 8 on this line, from a count that is a coin. A description, not a lesson.
+
 ## Trust calibration (standing section; updated at every grading)
 
 The asset is not the hit rate, it is the record of *which kind of call* can be trusted and by how much. `CALIBRATION.csv` holds one row per call (side, size, P(up), realised move, hit/miss); this section states the rule that reads it. A future session starts from this section and the standing lessons, not from pretraining priors.
