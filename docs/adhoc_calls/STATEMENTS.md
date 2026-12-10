@@ -458,3 +458,24 @@ Birkenstock UP 5.2 %, close to a coin. It raised its year in August and has sinc
 TAKE: Long Birkenstock, near a coin: a third under its high, it raised its year in August, and the dollar now flatters next year's euro numbers.
 THESIS: Birkenstock raised its year in August and the stock has since fallen about 20%, to a third under its high, with other shoe names. Last December its targets were cut down by a weak dollar and the stock lost 11%; today the euro is at 1.09 against 1.16 a year ago, which lifts next year's reported sales and margin. In my record a company this far under its high that meets its numbers is bought 8 times in 12.
 KILL: Birkenstock guides fiscal 2027 constant-currency revenue growth under 13 % at its low end, or adjusted EBITDA margin under 30 %, or reports fourth-quarter revenue under EUR 590 million.
+
+## 2026-12-10 — Costco (COST), DOWN 1.3 %, Dec 11 close vs Dec 10 close
+Costco DOWN 1.3 %, a coin. Its quarter's sales are already public: comparable sales up 11 %. The stock gained 18 % in three months and is 4 % under its high. Steady names near their highs were paid for good reports 2 times in 6. EPS of $4.92 and a higher close proves me wrong.
+
+TAKE: Short Costco, small and a coin: the quarter's sales are already public and the stock is up 18% in three months, near its high.
+THESIS: Costco publishes its sales every month, so the strong quarter, comparable sales up 11%, is already known. The stock gained 18% in 63 sessions and sits 4% under its high. In my record steady names near their highs after such a run were paid for a good report only 2 times in 6.
+KILL: Costco reports diluted EPS of $4.92 or more before one-off items.
+
+## 2026-12-10 — RH (RH), DOWN 5.0 %, Dec 11 close vs Dec 10 close
+RH DOWN 5.0 %. Its year needs the fourth quarter to grow 16 to 21 %, three times the third quarter's guide. A furniture peer with the same quarter cut its year today. The stock lost 38 % in a month, so the fall may be small. A held year and a higher close proves me wrong.
+
+TAKE: Short RH: its year needs sales to grow three times faster next quarter, and a furniture peer just cut its year on weak traffic.
+THESIS: RH's outlook for the year depends on a fourth quarter guided to grow 16% to 21%, after 2.6% in the second quarter and 5% to 6% guided for the third. Lovesac, with the same quarter, cut its year today and said traffic was weaker and freight dearer; RH had already named $50 million of extra cost from oil. The stock has lost 38% in a month, so the fall may be small.
+KILL: RH reports third-quarter revenue growth of 5.0 % or more with adjusted EBITDA margin of 12.5 % or more, and holds or raises its fiscal 2026 revenue growth outlook of 5.5 % to 7.0 %.
+
+## 2026-12-10 — Planet Labs (PL), UP 5.0 %, Dec 11 close vs Dec 10 close
+Planet Labs UP 5.0 %, close to a coin. It is 75 % under its high. It warned in September that this quarter would be smaller and kept its year, so the bar is low. Stocks this far down were bought on a met report 9 times in 13. A lowered year and a lower close proves me wrong.
+
+TAKE: Long Planet Labs, a coin with a lean: 75% under its high, it warned of a smaller quarter itself and kept its year.
+THESIS: Planet Labs is 75% under its May high and has lost about 39% since its September report, when it guided this quarter's revenue under the last one and kept its year. A warning the company gave itself sets a low bar, and in my record stocks this far down are bought on a met report 9 times in 13. It rose 7% today while the market fell 2.5%, which takes some of the gain away.
+KILL: Planet Labs lowers the midpoint of its fiscal 2027 revenue range below $433.3 million, or reports third-quarter revenue under $101 million.
