@@ -479,3 +479,10 @@ Planet Labs UP 5.0 %, close to a coin. It is 75 % under its high. It warned in S
 TAKE: Long Planet Labs, a coin with a lean: 75% under its high, it warned of a smaller quarter itself and kept its year.
 THESIS: Planet Labs is 75% under its May high and has lost about 39% since its September report, when it guided this quarter's revenue under the last one and kept its year. A warning the company gave itself sets a low bar, and in my record stocks this far down are bought on a met report 9 times in 13. It rose 7% today while the market fell 2.5%, which takes some of the gain away.
 KILL: Planet Labs lowers the midpoint of its fiscal 2027 revenue range below $433.3 million, or reports third-quarter revenue under $101 million.
+
+## 2026-12-14 — Oracle (ORCL), DOWN 7.0 %, Dec 15 close vs Dec 14 close
+Oracle DOWN 7%. It is down 60% from its high on its own debt, thin cloud margins and OpenAI concentration, not with its sector; inside the AI trade such a name has been sold even on a beat. Backlog and cash burn set the sign, not earnings. A strong backlog print bought up 2% proves me wrong.
+
+TAKE: Short Oracle: down 60% on its own debt and thin-cloud-margin fears, and inside the AI tape a beat from that kind of overhang has been sold.
+THESIS: Oracle has fallen 60% from its high on its own worries, rising debt, thin cloud margins and leaning on one customer in OpenAI, not with its sector. Inside the AI trade, names that fell on their own troubles have been sold even on a good quarter, while only those that fell with the sector bounced. Its backlog and cash burn, not its earnings, set the move, and the market already prices a 13% swing.
+KILL: Oracle reports non-GAAP EPS of $1.90 or more and RPO above $664 billion with fiscal 2027 reaffirmed, and the stock closes higher.
