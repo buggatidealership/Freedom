@@ -486,3 +486,31 @@ Oracle DOWN 7%. It is down 60% from its high on its own debt, thin cloud margins
 TAKE: Short Oracle: down 60% on its own debt and thin-cloud-margin fears, and inside the AI tape a beat from that kind of overhang has been sold.
 THESIS: Oracle has fallen 60% from its high on its own worries, rising debt, thin cloud margins and leaning on one customer in OpenAI, not with its sector. Inside the AI trade, names that fell on their own troubles have been sold even on a good quarter, while only those that fell with the sector bounced. Its backlog and cash burn, not its earnings, set the move, and the market already prices a 13% swing.
 KILL: Oracle reports non-GAAP EPS of $1.90 or more and RPO above $664 billion with fiscal 2027 reaffirmed, and the stock closes higher.
+
+## 2026-12-15 — HEICO (HEI), DOWN 3.0 %, Dec 16 close vs Dec 15 close
+HEICO DOWN 3.0%, near a coin. A ~30x aerospace compounder up 20% in three months, 4% under its high. It prints records, but names at their highs after such a run were paid for a good report only 2 of 6 in my book, and the tape is risk-off. A record print bought up 1% proves me wrong.
+
+TAKE: Short HEICO small, near a coin: a ~30x compounder up 20% in three months, at its high, where a record-but-expected print has little room up.
+THESIS: HEICO is an excellent aerospace-parts compounder that prints a record almost every quarter, and the market knows it: the stock is up 20 percent in three months and sits 4 percent under its high at about 30 times earnings. In my record, names at their highs after a run like that were paid for a good report only 2 times in 6. It is close to a coin; the risk-off tape and the stretched setup tilt it down.
+KILL: HEICO reports organic net sales growth near 14 % with operating margin at or above 25.1 %, and the stock closes higher.
+
+## 2026-12-15 — Nordson (NDSN), UP 3.0 %, Dec 16 close vs Dec 15 close
+Nordson LONG 3.0%. It was bought 8% on its last print, the option chain leans to calls over puts, and its 3-month run is a mild 5%, not a stretched 20%. I have no mechanism to short it. The risk is a soft first 2027 outlook. A below-street 2027 guide and a lower close proves me wrong.
+
+TAKE: Long Nordson small: it was bought 8 percent on its last print, the option market leans up, and its run into this one is mild, not stretched.
+THESIS: Nordson is a steady industrial that was bought 8 percent on its last report in August, and the option market is pricing calls over puts into tonight. It sits 4 percent under a high it made on December 3, but it only rose 5 percent over the last three months, so it is not stretched the way a 20 percent run would be. I have no mechanism to short it; the risk is a cautious first outlook for 2027.
+KILL: Nordson's initial fiscal 2027 outlook comes in below the street's ~$12.75, or Q4 EPS misses $3.42, and the stock closes lower.
+
+## 2026-12-15 — Worthington (WOR), DOWN 4.0 %, Dec 16 close vs Dec 15 close
+Worthington DOWN 4.0%. A building-products small-cap whose demand leans on housing, falling into the print (-5% in a week, -9% in a month) with the option chain pricing puts over calls. The market is set up for a miss or a soft outlook. A held outlook and a higher close proves me wrong.
+
+TAKE: Short Worthington: a rate-sensitive building-products small-cap falling into its print, with the option market pricing puts over calls.
+THESIS: Worthington makes consumer and building products whose demand leans on housing and construction, and with the ten-year near 4.85 percent and the Fed still hiking, that end market is under pressure. The stock is falling into the report, down 5 percent in a week and 9 percent in a month, and the option market is pricing puts well above calls. The market is positioned for a miss or a soft outlook; I take that side.
+KILL: Worthington reports second-quarter EPS above $0.70 with its consumer and building-products outlook held or raised, and the stock closes higher.
+
+## 2026-12-16 — Jabil (JBL), DOWN 4.5 %, Dec 16 close vs Dec 15 close
+Jabil DOWN 4.5%. It makes AI-datacenter hardware, a trade being sold: last quarter it beat and raised the year to $17.55 and fell 10%. Down 38% from its high but less than peers, and it bounced into the print. A beat here has been the thing to sell. A held outlook bought up 2% proves me wrong.
+
+TAKE: Short Jabil: last quarter it beat and raised the year and still fell 10 percent, the AI-hardware tape selling good prints. Same shape here.
+THESIS: Jabil makes AI-datacenter hardware, and that trade is being sold: last quarter it beat and lifted its full-year outlook to 17.55 dollars and the stock fell 10 percent. It is down 38 percent from its June high, though less than its hardware peers, which are down 50 to 58 percent. It bounced 2.7 percent into tonight; a strong print has been the thing to sell, not buy.
+KILL: Jabil reports core EPS above $4.20 with the fiscal 2027 outlook of $17.55 held or raised, and the stock closes higher.
