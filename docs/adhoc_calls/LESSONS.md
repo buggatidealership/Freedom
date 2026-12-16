@@ -1755,6 +1755,43 @@ Tallies (D): pre-release research **75.0 of 140**; coin 71.5 of 141. Brier runni
 
 Alternative reading (H): none that survives. The peers fell ~1.5 % while ORCL rose 9.86 %, so the move was entirely the print; the one thing I got right, the market direction, was swamped by it. Shared assumption: that the Yahoo rows match the exchange's settled rows, to be re-stamped.
 
+## 2026-12-16 (season two result) — Broadcom (AVGO)
+
+Call as submitted: LONG 4.5 %, market S&P 500 UP 0.1 %, P(up) 0.55. Measured (vendor rows): Dec 9 close 316.37 → Dec 10 close 322.66 = +1.99 %; sector fund SOXX −5.02 %; S&P 500 −2.91 %. **Right on the company, wrong on the market**: called up, the stock beat its chip fund by 7.01 points on a day the fund fell 5 %; the market call (up) was wrong on a −2.91 % tape. This is the formal result entry for a call already tallied in the Dec 10 grade; it is not re-counted.
+
+Lessons.
+1. WHEN: an AI name 25 % or more under its high prints a clear beat or raise and its chip fund is falling hard that day. THEN: the company-axis call is long — buy the residual; a red tape does not veto it. RECORD: 1 of 1 (AVGO +7.0 residual on SOXX −5.0); the deep-base-raise-bought cell helped and is clean on the residual here. Drop it if the next two such names underperform their fund on a beat. It confirmed this call rather than changing it.
+Description, not a lesson: the market-line coin was wrong again; I have no counted index edge.
+
+## 2026-12-16 (season two result) — Adobe (ADBE)
+
+Call as submitted: SHORT 4.0 %, market S&P 500 UP 0.1 %, P(up) 0.40. Measured (vendor rows): 208.10 → 204.02 = −1.96 %; sector fund IGV −3.46 %; S&P 500 −2.91 %. **Wrong on both**: called down, but the stock beat its software fund by 1.50 points — the company-specific move was up — and the market call (up) was wrong. The absolute close fell, so the Dec 10 grade logged a hit; on the company axis the call was wrong, because the tape did the falling. Already tallied Dec 10; not re-counted.
+
+Lessons.
+1. WHEN: I make a DOWN call on a filing-based cut line and the sector fund falls 3 % or more on the grade day. THEN: credit the cut-line cell on the residual (stock minus fund), not the absolute close; an absolute hit there is the tape, and my confidence in the cell should follow the residual. RECORD: on the residual, filing-based cut-line DOWN calls are 4 of 5 (CIEN −6.6 confirms, ADBE +1.5 does not). Drop the residual-scoring if the next three absolute hits also have the stock underperforming its fund. It would not have flipped the side, but it lowers my claim on Adobe's "sum from its filings" — that sum did not sell the stock against its peers.
+
+## 2026-12-16 (season two result) — Ciena (CIEN)
+
+Call as submitted: SHORT 6.5 %, market S&P 500 UP 0.1 %, P(up) 0.44. Measured (vendor rows): 264.25 → 233.57 = −11.61 %; sector fund SOXX −5.02 %; S&P 500 −2.91 %. **Right on the company, wrong on the market**: called down, the stock underperformed its fund by 6.59 points; the market call (up) was wrong. Already tallied Dec 10; not re-counted.
+
+Lessons.
+1. WHEN: a networking or hardware name has a gross-margin or inventory leg I can gate from its own filings, one that can fire on a one-off charge. THEN: size the DOWN call for a double-digit tail if that leg fires, even when my headline reason is something else. RECORD: 1 of 1 (CIEN −11.6; the gated margin leg fired on an inventory charge, my named reasons did not), and the residual (−6.6) confirms the company axis. Drop it if the next two gated-margin fires move less than 5 %. It helped: the gated leg, not my narrative, drove the hit.
+
+## 2026-12-16 (season two result) — Birkenstock (BIRK)
+
+Call as submitted: LONG 5.2 %, market S&P 500 UP 0.1 %, P(up) 0.52. Measured (vendor rows): 32.50 → 25.01 = −23.05 %; sector fund XRT −2.18 %; S&P 500 −2.91 %. **Wrong on both**, my worst of the round: called up, the stock underperformed its fund by 20.87 points, and the market call was wrong. Already tallied Dec 10; not re-counted.
+
+Lessons.
+1. WHEN: a de-rated consumer or growth name has a dated preview (within two weeks) naming a specific shortfall, with estimate cuts leaning the same way. THEN: the de-rated-base-buys-a-met-line cell does not side a long; the named shortfall is a cut at 0.40 or more and the side is short or aside. RECORD: the named shortfall printed 2 of 2 (DraftKings, Birkenstock). Drop it if the next two such previews are wrong. It HURT here: I went long and the US-demand shortfall printed; following it flips the call.
+2. WHEN: a growth name's own volume or guide line is the thing in question. THEN: it is not a long at any drawdown. RECORD: 3 of 3 (Reddit, NIO, Birkenstock). HURT here; it would have removed the long.
+
+## 2026-12-16 (season two result) — Oracle (ORCL)
+
+Call as submitted: SHORT 7.0 %, market S&P 500 DOWN 0.3 %, P(up) 0.40. Official close given: **+9.89 %** (I measured +9.86 on Yahoo; re-stamped to the record, no label change). Sector fund IGV +0.62 % (Dec 14 → Dec 15); S&P 500 −1.30 %. **Wrong on the company, right on the market**: called down, the stock rose and beat its fund by about 9.3 points; the market call (down) was right. This re-states the 2026-12-15 entry at the official close and is already tallied there; not re-counted.
+
+Lessons.
+1. WHEN: a name has fallen far on a specific, nameable concern and the print directly answers it (OCI +146 %, $42 B of new contracts with Google and Meta — customers beyond OpenAI). THEN: it is bought, deep base or not. RECORD: the "fell on its own concern → sold" cell is 2 of 3 (it failed on Oracle). Drop the sold reading when the print names the specific fix. It would have flipped this call to long; my own alternative paragraph said so, and I called against it.
+
 ## Trust calibration (standing section; updated at every grading)
 
 The asset is not the hit rate, it is the record of *which kind of call* can be trusted and by how much. `CALIBRATION.csv` holds one row per call (side, size, P(up), realised move, hit/miss); this section states the rule that reads it. A future session starts from this section and the standing lessons, not from pretraining priors.
