@@ -514,3 +514,24 @@ Jabil DOWN 4.5%. It makes AI-datacenter hardware, a trade being sold: last quart
 TAKE: Short Jabil: last quarter it beat and raised the year and still fell 10 percent, the AI-hardware tape selling good prints. Same shape here.
 THESIS: Jabil makes AI-datacenter hardware, and that trade is being sold: last quarter it beat and lifted its full-year outlook to 17.55 dollars and the stock fell 10 percent. It is down 38 percent from its June high, though less than its hardware peers, which are down 50 to 58 percent. It bounced 2.7 percent into tonight; a strong print has been the thing to sell, not buy.
 KILL: Jabil reports core EPS above $4.20 with the fiscal 2027 outlook of $17.55 held or raised, and the stock closes higher.
+
+## 2026-12-16 — Lennar fiscal Q4; first FY27 guide into a rate-driven homebuilder downturn (LEN), DOWN 4.5 %, the Dec 17 close against the Dec 16 close
+Lennar reports fiscal Q4 after the close. I read it short: a homebuilder down 44 % from its high, lower after nine of its last eleven reports, into a rate-driven demand downturn its same-quarter sibling Toll just called worsening before being sold. Tonight's first fiscal-2027 guide is the sign-setter, and those guides are being cut.
+
+TAKE: Lennar Q4 tonight: short. The first 2027 guide should cut deliveries/margins like Toll did, into a rate-driven housing downturn.
+THESIS: A de-rated homebuilder (-44 % from its high) lower after 9 of its last 11 reports, into a rate-driven demand downturn its same-quarter sibling Toll just flagged worsening and was sold -5.5 % on. Tonight's first fiscal-2027 guide is the sign-setter and homebuilder guides are being cut.
+KILL: A close up 2 %+: Q4 gross margin >=16.0 % with a first fiscal-2027 guide that holds deliveries near 80,000 and margin >=15.5 %, and the washed-out stock is bought on 'not worse than feared'.
+
+## 2026-12-17 — Accenture fiscal Q1; de-rated on a crowded AI-consulting fear with the bar cut (ACN), UP 5.5 %, the Dec 17 close against the Dec 16 close
+Accenture reports fiscal Q1 before the open. I read it long: a name down 25 % from its high on a crowded 'AI shrinks consulting' fear that is sentiment, not yet in its numbers, with analysts cutting the bar three to four times into the print. It rose 15.8 % on this exact setup last quarter.
+
+TAKE: Accenture Q1 pre-open: long. Down 25 % on an AI-eats-consulting fear, the bar cut 3-4x; it ripped +15.8 % on this exact setup last quarter.
+THESIS: A de-rated name (down 25 %, down 11 % into the print) whose crowded 'AI shrinks consulting' fear is sentiment not yet in the numbers, with the street bar cut 3-4 times in four weeks and the options leaning to calls. A cleared lowered bar is bought, and Accenture rose 15.8 % on exactly this configuration on Oct 1. The kill is bookings: if they fall or the FY revenue-growth guide is cut, the fear is confirmed and it sells.
+KILL: A close down 3 %+: new bookings fall year-on-year or book-to-bill drops below 1.0, or the fiscal-2027 revenue-growth guide is cut below 3 % local currency — the AI-disruption fear confirmed.
+
+## 2026-12-17 — General Mills fiscal Q2; a de-rated but declining staple into a weak defensive tape (GIS), DOWN 3.0 %, the Dec 17 close against the Dec 16 close
+General Mills reports fiscal Q2 before the open. I read it down, barely: a defensive down 37 % from its high, but the decline is real — fiscal-2027 operating profit guided down 8 to 13 percent, volumes still negative — so meeting an already-cut bar is no catalyst, into a weak staples tape.
+
+TAKE: General Mills Q2 pre-open: short. A shrinking staple (2027 op profit guided down 8-13 %, volumes falling) meeting a cut bar is no catalyst.
+THESIS: A de-rated defensive (down 37 %) but the decline is real and in the numbers — fiscal-2027 adjusted operating profit guided down 8-13 % and North America Retail volume -2 — so meeting an already-cut EPS bar is not the inflection the de-rated-buys-a-met-line cell rewards. Into a weak staples tape and the December sold-print regime, I read it down. The kill is the options' 2.5:1 call-skew and a washed-out 5 %-yield name bought on a stable reaffirm.
+KILL: A close up 2 %+: organic net sales turn positive and the fiscal-2027 adjusted-EPS guide is raised above $3.00-3.20, and the washed-out 5 %-yield defensive is bought on a stable reaffirm — the options' call-skew paying.
