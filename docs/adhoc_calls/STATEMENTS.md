@@ -549,3 +549,24 @@ Nike reports after the close. I read it long: the company flagged this weak quar
 TAKE: Nike Q2 tonight: long. Down half from its high, it flagged this weak quarter in October and reaffirmed the year in November.
 THESIS: Nike told the market in October that this quarter carries a timing headwind and reaffirmed the year at its November investor day, so the bar is lowered and the stock has not run into it. A met quarter with the year held is relief on a name down 49 %. The kill is China or gross margin worse than flagged, or the year's EPS range cut.
 KILL: A close down 3 %+: Q2 revenue under $10.8 B, a cut to the fiscal-2027 adjusted-EPS range of $1.15-1.35, or gross margin down year on year.
+
+## 2026-12-17 — BlackBerry fiscal Q3; a QNX momentum name whose own run-ins were bought (BB), UP 6.0 %, the Dec 18 close against the Dec 17 close
+BlackBerry reports after the close. I read it long, at a modest size: the stock is up 44 % in a month on its QNX car software, but its own record is that run-ups into its reports were bought five times of six. The risk is QNX missing its guide.
+
+TAKE: BlackBerry Q3 tonight: long. Up 44 % in a month, but its own run-ins into reports were bought 5 of 6 and it guides low.
+THESIS: BlackBerry has run 44 % in a month on QNX news, which my pooled count says gets sold on the print. Its own record says otherwise: run-ins into its reports were bought five times of six, and its Q3 guide sits below Q2 on lumpy licensing. The kill is QNX under its guide or the year cut.
+KILL: A close down 3 %+: QNX revenue under $82 M or the fiscal-2027 revenue guide cut below $616-636 M.
+
+## 2026-12-18 — Carnival fiscal Q4 and first 2027 guide; record bookings against fuel (CCL), UP 4.5 %, the Dec 18 close against the Dec 17 close
+Carnival reports before the open. I read it long, near a coin: it said in September that 2027 is booked at record occupancy and prices, and it habitually beats its own guidance. The risk is fuel, up 6 % in two days, pulling the first 2027 profit guide below this year's.
+
+TAKE: Carnival Q4 pre-open: long, near a coin. It said 2027 is booked at record occupancy and price; fuel is the risk.
+THESIS: Carnival beats its own guidance habitually and said in September that 2027 is booked at record occupancy and prices. The first 2027 guide should reflect that, and the stock held flat while the cruise group fell this week. The kill is fuel: a 2027 EPS guide below 2026 or yields under 1 %.
+KILL: A close down 3 %+: a first 2027 adjusted-EPS guide below 2026, or net yields guided under +1 % in constant currency.
+
+## 2026-12-18 — Darden fiscal Q2; the year needs acceleration and Olive Garden is at 1 % (DRI), DOWN 3.0 %, the Dec 18 close against the Dec 17 close
+Darden reports before the open. I read it short, by a little: its own outlook needs earnings growth to roughly double over the rest of the year after a 4 % first quarter, with Olive Garden comps at 1 %. The risk is Olive Garden re-accelerating and the year held.
+
+TAKE: Darden Q2 pre-open: short. Its own year needs EPS growth to double after a 4 % first quarter, and Olive Garden is at 1 % comps.
+THESIS: Darden's own outlook needs Q2-Q4 earnings growth of 7.5-10.4 % after a first quarter of 4.1 %, with Olive Garden comps at 1.1 % against a 2.5-3.5 % plan. A reaffirm or a narrow to the low end is the likely print, and a steady name near its high is rarely paid for that. The kill is Olive Garden back above 2.5 % with the year held.
+KILL: A close up 2 %+: Q2 adjusted EPS above $2.27 with Olive Garden comps at 2.5 % or more and the fiscal-2027 range held or raised.
