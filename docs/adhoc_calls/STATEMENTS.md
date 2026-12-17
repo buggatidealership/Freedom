@@ -535,3 +535,17 @@ General Mills reports fiscal Q2 before the open. I read it down, barely: a defen
 TAKE: General Mills Q2 pre-open: short. A shrinking staple (2027 op profit guided down 8-13 %, volumes falling) meeting a cut bar is no catalyst.
 THESIS: A de-rated defensive (down 37 %) but the decline is real and in the numbers — fiscal-2027 adjusted operating profit guided down 8-13 % and North America Retail volume -2 — so meeting an already-cut EPS bar is not the inflection the de-rated-buys-a-met-line cell rewards. Into a weak staples tape and the December sold-print regime, I read it down. The kill is the options' 2.5:1 call-skew and a washed-out 5 %-yield name bought on a stable reaffirm.
 KILL: A close up 2 %+: organic net sales turn positive and the fiscal-2027 adjusted-EPS guide is raised above $3.00-3.20, and the washed-out 5 %-yield defensive is bought on a stable reaffirm — the options' call-skew paying.
+
+## 2026-12-17 — Micron fiscal Q1; a deep-base memory raise after an 18 % five-session run-in (MU), DOWN 6.0 %, the Dec 18 close against the Dec 17 close
+Micron reports after the close. I read it short: the stock is up 18 % in five sessions and the chip fund 14 %, so a good guide is largely paid for before it prints. The risk is a guide far above the whisper that ends the memory-peak fear outright.
+
+TAKE: Micron Q1 tonight: short. Up 18 % in five days with chips +14 %; a raise that meets the whisper is already paid for.
+THESIS: Micron fell 41 % on a memory-peak fear and then took back 18 % in five sessions as the chip fund ran 14 %. A raise is the likely print, but after runs like this my count says the report day gives it back (14 of 18 lower; chip-run subset 3 of 4). The case against is a Q2 guide far above the whisper that answers the peak fear outright.
+KILL: A close up 2 %+: Q1 revenue at or above $63.0 B with a Q2 revenue guide above the Q1 actual and margin held near 86 %, bought through the 18 % run-in.
+
+## 2026-12-17 — Nike fiscal Q2; a flagged, reaffirmed lowered bar on a de-rated turnaround (NKE), UP 5.0 %, the Dec 18 close against the Dec 17 close
+Nike reports after the close. I read it long: the company flagged this weak quarter in October and reaffirmed the year at its November investor day, and the stock, down half from its high, has not run into the print. The risk is China or margins worse than flagged.
+
+TAKE: Nike Q2 tonight: long. Down half from its high, it flagged this weak quarter in October and reaffirmed the year in November.
+THESIS: Nike told the market in October that this quarter carries a timing headwind and reaffirmed the year at its November investor day, so the bar is lowered and the stock has not run into it. A met quarter with the year held is relief on a name down 49 %. The kill is China or gross margin worse than flagged, or the year's EPS range cut.
+KILL: A close down 3 %+: Q2 revenue under $10.8 B, a cut to the fiscal-2027 adjusted-EPS range of $1.15-1.35, or gross margin down year on year.
